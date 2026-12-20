@@ -29,8 +29,6 @@ Thanks to all the contributors (more than 100 people), to all the projects liste
 over these years, and to the communities and events across Italy we partnered with. All of this
 let me meet many people, learn new things and challenge myself.
 
-Fabrizio Cafolla
-
 **Awesome European OpenSource** is a curated index of open-source projects originating in European countries. It is part of the broader [European OpenSource](https://european-opensource.github.io/europeanopensource.eu) community whose goals are to:
 
 - Build an European OpenSource catalog
