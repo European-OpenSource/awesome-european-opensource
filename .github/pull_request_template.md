@@ -1,7 +1,7 @@
 ## PR Checklist
 
-- [ ] I have read the [Contributing Guidelines on pull requests](https://github.com/European-OpenSource/awesome-opensource-projects/blob/main/CONTRIBUTING.md#pull-requests).
-- [ ] I have read the [Code of conduct](https://github.com/European-OpenSource/awesome-opensource-projects/blob/main/CODE_OF_CONDUCT.md).
+- [ ] I have read the [Contributing Guidelines on pull requests](https://github.com/European-OpenSource/awesome-european-opensource/blob/main/CONTRIBUTING.md#pull-requests).
+- [ ] I have read the [Code of conduct](https://github.com/European-OpenSource/awesome-european-opensource/blob/main/CODE_OF_CONDUCT.md).
 - [ ] I have read the [CLA](https://github.com/European-OpenSource/europeanopensource.eu/blob/main/CLA.md) and accept the condition.
 
 **If this is an added new project**:

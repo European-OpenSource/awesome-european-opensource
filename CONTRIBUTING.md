@@ -77,7 +77,7 @@ The preferred way to submit a project is via GitHub Issue — the process is ful
 
 #### Via Tally form (deprecated)
 
-You can still submit a project via the [Tally form](https://europeanopensource.eu/form). Submissions received there are periodically reviewed by a maintainer, who will create a GitHub Issue on your behalf and run the same automated process described above. This path is less prioritised and takes longer to validate.
+You can still submit a project via the [Tally form](https://european-opensource.github.io/europeanopensource.eu/form). Submissions received there are periodically reviewed by a maintainer, who will create a GitHub Issue on your behalf and run the same automated process described above. This path is less prioritised and takes longer to validate.
 
 ## Join our Community
 

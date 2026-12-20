@@ -352,5 +352,5 @@ body:
     attributes:
       label: Terms & Conditions
       options:
-        - label: I have read and accept the [Terms & Conditions](https://europeanopensource.eu/terms-and-conditions/)
+        - label: I have read and accept the [Terms & Conditions](https://european-opensource.github.io/europeanopensource.eu/terms-and-conditions)
           required: true
